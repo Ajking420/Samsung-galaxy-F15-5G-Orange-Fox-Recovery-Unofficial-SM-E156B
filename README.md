@@ -24,4 +24,4 @@ V 2.0 --Stable--
 --------------
 * Decryption 
 
-# Device Samsung galaxy F15 5G Oue Ui 7.0 Android 15
+# Device Samsung galaxy F15 5G Based on Oue Ui 7.0 Android 15
