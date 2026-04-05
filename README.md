@@ -59,9 +59,9 @@ V 2.0 --Stable--
       Load Recovery.tar File in AP Section Press Start After power of your device Instantly Press ( Volume up + Power)          Button to boot in to recovery --- If it caused bootloop (Never Happened) repeat all Step and this time Download
       Patched-vbmeta.tar from releases and Rename it to vbmeta.tar and load vbmeta to userdata section in odin &                recovery.tar in AP section then Flash it.
 
-  *(b) anathor mobile
+  *(b) another mobile
   ---------------------
-  *--- if you don't have pc then use your Friend mobile, as host  download eros apk from Google play connect your mobile         to    anathor mobile via type c to c or or if C to B with Otg open eros load recovery.tar in AP FLASH IT.
+  *--- if you don't have pc then use your Friend mobile, as host  download eros apk from Google play connect your mobile         to    another mobile via type c to c or or if C to B with Otg open eros load recovery.tar in AP FLASH IT.
 
   #-----GSI Guide-----
 
